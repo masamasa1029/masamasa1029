@@ -10,6 +10,10 @@ C# を中心に業務アプリ開発をしているエンジニアです。趣�
 
 - [AnimScaleTuner](https://github.com/masamasa1029/AnimScaleTuner) — アニメーション倍率3種を0.00〜1.00倍まで0.01刻みで設定する小さなアプリ
 - [AdbToggle](https://github.com/masamasa1029/AdbToggle) — USBデバッグの有効・無効を画面とクイック設定タイルから切り替えるアプリ（root必須）
+- [QrTextGen](https://github.com/masamasa1029/QrTextGen) — テキストからQRコードを生成するだけの最小のアプリ（権限なし）
+- [QrTextScan](https://github.com/masamasa1029/QrTextScan) — QRコードとバーコードを読み取るだけの最小のアプリ（権限はカメラだけ）
+- [RefreshRateTuner](https://github.com/masamasa1029/RefreshRateTuner) — 画面リフレッシュレートの上限・下限をスライダーで設定するアプリ（root必須）
+- [ScreenOffAssist](https://github.com/masamasa1029/ScreenOffAssist) — ホームボタン長押し（アシスト）で画面をオフにするだけの最小のアプリ
 
 ### Windows ツール
 
@@ -27,6 +31,13 @@ C# を中心に業務アプリ開発をしているエンジニアです。趣�
 ### ユーザースクリプト
 
 - [TwitchScreenCommentScroller](https://github.com/masamasa1029/TwitchScreenCommentScroller) — Twitch のコメントを画面上に流す Tampermonkey スクリプト
+- [YouTubeNicoComments](https://github.com/masamasa1029/YouTubeNicoComments) — YouTube ライブのチャットをニコニコ動画風に流す Tampermonkey スクリプト（Canvas描画で軽量）
+- [KickCommentScrollNew](https://github.com/masamasa1029/KickCommentScrollNew) — Kick のライブチャットをニコニコ動画風に流す Tampermonkey スクリプト（エモート対応）
+
+### 自宅サーバー / 録画
+
+- [denpa-wake](https://github.com/masamasa1029/denpa-wake) — denpa の録画予約に合わせて PC を電源オフ状態から RTC アラームで起こす仕組み
+- [CutCmLossless](https://github.com/masamasa1029/CutCmLossless) — チャプター名「CM」の区間を無劣化で取り除くスクリプト（mkvmerge + ffmpeg）
 
 ## 方針
 
