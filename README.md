@@ -12,7 +12,7 @@ C# を中心に業務アプリ開発をしているエンジニアです。趣�
 - [AdbToggle](https://github.com/masamasa1029/AdbToggle) — USBデバッグの有効・無効を画面とクイック設定タイルから切り替えるアプリ（root必須）
 - [QrTextGen](https://github.com/masamasa1029/QrTextGen) — テキストからQRコードを生成するだけの最小のアプリ（権限なし）
 - [QrTextScan](https://github.com/masamasa1029/QrTextScan) — QRコードとバーコードを読み取るだけの最小のアプリ（権限はカメラだけ）
-- [RefreshRateTuner](https://github.com/masamasa1029/RefreshRateTuner) — 画面リフレッシュレートの上限・下限をスライダーで設定するアプリ（root必須）
+- [RefreshRateTuner](https://github.com/masamasa1029/RefreshRateTuner) — 画面リフレッシュレートの上限・下限をスライダーで設定するアプリ（rootまたはShizukuが必要）
 - [ScreenOffAssist](https://github.com/masamasa1029/ScreenOffAssist) — ホームボタン長押し（アシスト）で画面をオフにするだけの最小のアプリ
 - [DefaultBrowserSwitcher](https://github.com/masamasa1029/DefaultBrowserSwitcher) — デフォルトブラウザを画面とクイック設定タイルで切り替えるアプリ（rootまたはShizukuが必要）
 
