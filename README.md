@@ -31,7 +31,6 @@ C# を中心に業務アプリ開発をしているエンジニアです。趣�
 ### ユーザースクリプト
 
 - [TwitchScreenCommentScroller](https://github.com/masamasa1029/TwitchScreenCommentScroller) — Twitch のコメントを画面上に流す Tampermonkey スクリプト
-- [YouTubeNicoComments](https://github.com/masamasa1029/YouTubeNicoComments) — YouTube ライブのチャットをニコニコ動画風に流す Tampermonkey スクリプト（Canvas描画で軽量）
 - [KickCommentScrollNew](https://github.com/masamasa1029/KickCommentScrollNew) — Kick のライブチャットをニコニコ動画風に流す Tampermonkey スクリプト（エモート対応）
 
 ### 自宅サーバー / 録画
