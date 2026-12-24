@@ -14,6 +14,7 @@ C# を中心に業務アプリ開発をしているエンジニアです。趣�
 - [QrTextScan](https://github.com/masamasa1029/QrTextScan) — QRコードとバーコードを読み取るだけの最小のアプリ（権限はカメラだけ）
 - [RefreshRateTuner](https://github.com/masamasa1029/RefreshRateTuner) — 画面リフレッシュレートの上限・下限をスライダーで設定するアプリ（root必須）
 - [ScreenOffAssist](https://github.com/masamasa1029/ScreenOffAssist) — ホームボタン長押し（アシスト）で画面をオフにするだけの最小のアプリ
+- [DefaultBrowserSwitcher](https://github.com/masamasa1029/DefaultBrowserSwitcher) — デフォルトブラウザを画面とクイック設定タイルで切り替えるアプリ（root必須）
 
 ### Windows ツール
 
