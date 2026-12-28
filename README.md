@@ -28,6 +28,7 @@ C# を中心に業務アプリ開発をしているエンジニアです。趣�
 - [KickCommentScrollApi](https://github.com/masamasa1029/KickCommentScrollApi) — Kick のライブ・アーカイブのコメントを、API取得でニコニコ風に動画上へ流す Tampermonkey スクリプト。チャット欄を閉じていても流れる
 - [KickCommentScrollNew](https://github.com/masamasa1029/KickCommentScrollNew) — Kick のライブチャットをニコニコ動画風に動画上へ流す Tampermonkey スクリプト（Canvas描画、エモート対応）
 - [TwitchCommentScrollApi](https://github.com/masamasa1029/TwitchCommentScrollApi) — Twitch のライブ・アーカイブのコメントを、匿名IRC取得でニコニコ風に動画上へ流す Tampermonkey スクリプト（7TV / BetterTTV / FrankerFaceZ エモート対応）
+- [TwitchCommentOverlay](https://github.com/masamasa1029/TwitchCommentOverlay) — Twitch のライブ・アーカイブのコメントを、動画の左端・右端に縦リストで重ねて表示する Tampermonkey スクリプト（匿名IRC取得、背景・文字の不透明度を別々に設定可能）
 - [TwitchScreenCommentScroller](https://github.com/masamasa1029/TwitchScreenCommentScroller) — Twitch のコメントを画面上に流す Tampermonkey スクリプト
 - [YouTubeNicoCommentsDOM](https://github.com/masamasa1029/YouTubeNicoCommentsDOM) — YouTube ライブのチャットをニコニコ動画風に流す Tampermonkey スクリプト（DOM要素+Web Animations APIで滑らか）
 - [SoftBankAirDHCP](https://github.com/masamasa1029/SoftBankAirDHCP) — SoftBank Air ターミナル4の管理画面に DHCP サーバの有効／無効設定を追加するユーザースクリプト
