@@ -19,6 +19,7 @@ C# を中心に業務アプリ開発をしているエンジニアです。趣�
 ### Windows / Web ツール
 
 - [KickCommentViewerTauri](https://github.com/masamasa1029/KickCommentViewerTauri) — Kick のコメント表示画面。Windows exe版（Tauri / Rust + WebView2）と、ブラウザでそのまま使える [Web版](https://masamasa1029.github.io/KickCommentViewerTauri/) がある。読み上げ、Bot非表示、滑らかスクロールなど
+- [TwitchCommentViewer](https://github.com/masamasa1029/TwitchCommentViewer) — Twitch のコメント表示画面。Windows exe版（Tauri / Rust + WebView2）と、ブラウザでそのまま使える [Web版](https://masamasa1029.github.io/TwitchCommentViewer/) がある。匿名IRC取得、7TV / BetterTTV / FrankerFaceZ エモート対応、読み上げ、Bot非表示など
 - [QrScreenScan](https://github.com/masamasa1029/QrScreenScan) — 画面上のQRコードとバーコードを範囲選択して読み取るユーティリティ
 - [WakeDeck](https://github.com/masamasa1029/WakeDeck) — Wake-on-LAN と SSH で自宅サーバーの電源を操作するアプリ
 
