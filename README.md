@@ -44,6 +44,7 @@ C# を中心に業務アプリ開発をしているエンジニアです。趣�
 
 ### 自宅サーバー / 録画
 
+- [denpa-wake](https://github.com/masamasa1029/denpa-wake) — denpa の録画予約に合わせて PC を電源オフ状態から RTC アラームで起こし、録画後に電源オフと次回予約の仕込みまで行う仕組み。denpa の更新も画面からできる
 - [CutCmLossless](https://github.com/masamasa1029/CutCmLossless) — チャプター名「CM」の区間を無劣化で取り除くスクリプト（mkvmerge + ffmpeg、Windows / Ubuntu 共通）
 
 ## 方針
